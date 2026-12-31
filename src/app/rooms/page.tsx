@@ -2,6 +2,7 @@
 import "./extra.css";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { api } from "@/components/api";
+import { HelpButton } from "@/components/help";
 
 const DICE = ["", "⚀", "⚁", "⚂", "⚃", "⚄", "⚅"];
 const STATUS_HE: Record<string, string> = { WAITING: "חדר המתנה", PLAYING: "משחק פעיל", FINISHED: "המשחק הסתיים" };
@@ -174,7 +175,7 @@ export default function RoomsPage() {
 
   // ---------- lobby ----------
   return (<>
-    <h1>חדרים פרטיים 👥</h1>
+    <div style={{display:"flex",alignItems:"center",gap:12,flexWrap:"wrap"}}><h1 style={{margin:0}}>חדרים פרטיים 👥</h1><HelpButton topicKey="rooms" /></div>
     <p className="muted">פתחו חדר פרטי, שתפו קוד הזמנה עם חברים, שוחחו בצ׳אט ושחקו דו־קרב קוביות — בלי הימורים ובלי מטבעות.</p>
     {msg && <p className="error">{msg}</p>}
     <div className="grid">

@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { api , appPath } from "@/components/api";
+import { AuthVideoBackground } from "@/components/videoBg";
 
 /** Client-side mirror of the server password policy (server re-checks). */
 function strength(pw: string): { ok: boolean; score: number; message: string } {
@@ -71,7 +72,8 @@ export function RegisterForm({ siteKey }: { siteKey: string | null }) {
     }
   }
 
-  return (
+  return (<>
+    <AuthVideoBackground />
     <div className="card auth-card">
       <div style={{ textAlign: "center", fontSize: 46 }}>👑</div>
       <div className="fog-logo" dir="ltr" style={{ textAlign: "center" }}>FOG</div>
@@ -106,5 +108,5 @@ export function RegisterForm({ siteKey }: { siteKey: string | null }) {
       <p className="muted" style={{ textAlign: "center" }}>כבר יש לך חשבון? <Link href="/login">התחברות</Link></p>
       <p className="splash-note" style={{ textAlign: "center" }}>מטבעות וירטואליים בלבד, ללא ערך כספי.</p>
     </div>
-  );
+  </>);
 }

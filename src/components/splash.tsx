@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { sfx } from "./sound";
+import { HomeVideoBackground } from "./videoBg";
 
 /**
  * Full-screen entry splash, once per browser session.
@@ -24,6 +25,7 @@ export function Splash() {
   };
   return (
     <div className="splash" role="dialog" aria-label="כניסה ל-Royal Casino">
+      <HomeVideoBackground />
       <div className="splash-inner">
         <div className="splash-crown">👑</div>
         <h1 className="fog-logo" dir="ltr">FOG</h1>

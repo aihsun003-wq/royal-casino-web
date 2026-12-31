@@ -7,6 +7,7 @@ import "./extra.css";
 import { ChipRow, fmt } from "@/components/gamekit";
 import { setGlobalBalance } from "@/components/shell";
 import { sfx } from "@/components/sound";
+import { HelpButton } from "@/components/help";
 
 const STATUS_HE: Record<string, string> = {
   SCHEDULED: "מתוכנן", LIVE: "משוחק עכשיו", FINISHED: "הסתיים",
@@ -156,7 +157,7 @@ export default function Sports() {
   };
 
   return (<>
-    <h1>⚽ ליגת העל — ספורט ותחזיות</h1>
+    <div style={{display:"flex",alignItems:"center",gap:12,flexWrap:"wrap"}}><h1 style={{margin:0}}>⚽ ליגת העל — ספורט ותחזיות</h1><HelpButton topicKey="sports" /></div>
     <p className="muted">ההימורים נפתחים 48 שעות לפני שריקת הפתיחה
       ונסגרים 10 דקות לפניה. היחס נשמר ברגע ההשתתפות, וההכרעה מתבצעת אוטומטית בסיום המשחק.</p>
     {data?.sync?.lastSyncAt && (

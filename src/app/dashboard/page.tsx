@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { api , appPath } from "@/components/api";
 import { ChipRow, fmt } from "@/components/gamekit";
 import { sfx } from "@/components/sound";
+import { HelpButton } from "@/components/help";
 
 const LEDGER_HE: Record<string, string> = {
   admin_grant: "הענקת מנהל", admin_remove: "הסרת מנהל", game_bet: "הימור במשחק",
@@ -73,7 +74,7 @@ export default function Dashboard() {
   );
 
   return (<>
-    <h1>שלום {me.username} 👑</h1>
+    <div style={{display:"flex",alignItems:"center",gap:12,flexWrap:"wrap"}}><h1 style={{margin:0}}>שלום {me.username} 👑</h1><HelpButton topicKey="wallet" /></div>
     <div className="panel balance-hero">
       <div className="muted">היתרה שלך</div>
       <div className="amount num">{fmt(eng?.balance ?? me.balance)}</div>

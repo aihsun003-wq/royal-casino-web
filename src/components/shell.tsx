@@ -22,6 +22,7 @@ const TOP = [
   { href: "/friends", label: "חברים", icon: "🤝" },
   { href: "/profile", label: "פרופיל", icon: "👑" },
   { href: "/leaderboard", label: "מובילים וטורנירים", icon: "🏆" },
+  { href: "/help", label: "הסברים", icon: "❓" },
   { href: "/admin", label: "ניהול", icon: "🛡️" },
 ];
 

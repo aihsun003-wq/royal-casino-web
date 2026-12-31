@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { api , appPath } from "@/components/api";
+import { AuthVideoBackground } from "@/components/videoBg";
 export default function Login() {
   const [username, setUsername] = useState(""); const [password, setPassword] = useState("");
   const [msg, setMsg] = useState(""); const [busy, setBusy] = useState(false);
@@ -10,7 +11,8 @@ export default function Login() {
     try { await api("/api/auth/login", { username: username.trim(), password }); location.href = appPath("/games"); }
     catch (e: any) { setMsg(e.message); setBusy(false); }
   }
-  return (
+  return (<>
+    <AuthVideoBackground />
     <div className="card auth-card">
       <div style={{ textAlign: "center", fontSize: 46 }}>👑</div>
       <div className="fog-logo" dir="ltr" style={{ textAlign: "center" }}>FOG</div>
@@ -24,5 +26,5 @@ export default function Login() {
       <p className="muted" style={{ textAlign: "center" }}>אין לך חשבון? <Link href="/register">הרשמה</Link></p>
       <p className="muted" style={{ textAlign: "center" }}>ההתחברות נשמרת במכשיר למשך 7 ימים — גם אחרי סגירת הדפדפן וכיבוי הטלפון.</p>
     </div>
-  );
+  </>);
 }

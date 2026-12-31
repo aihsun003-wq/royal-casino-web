@@ -1,6 +1,8 @@
 "use client";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { HelpButton } from "./help";
 import { api, idem } from "./api";
 import { sfx } from "./sound";
 import { fmt, setGlobalBalance } from "./shell";
@@ -21,10 +23,13 @@ export function useMe() {
 }
 
 export function GameHead({ title, icon }: { title: string; icon: string }) {
+  const pathname = usePathname() || "";
+  const gameKey = pathname.split("/").filter(Boolean).pop() || "";
   return (
     <div className="game-head">
       <Link className="btn ghost back-btn" href="/games">→ משחקים</Link>
       <h1>{icon} {title}</h1>
+      <HelpButton topicKey={gameKey} />
     </div>
   );
 }

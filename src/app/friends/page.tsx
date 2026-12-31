@@ -2,6 +2,7 @@
 import "./extra.css";
 import { useCallback, useEffect, useState } from "react";
 import { api } from "@/components/api";
+import { HelpButton } from "@/components/help";
 
 export default function FriendsPage() {
   const [me, setMe] = useState<any>(null);
@@ -46,7 +47,7 @@ export default function FriendsPage() {
       : <span className="muted"><span className="dot" />לא מחובר</span>;
 
   return (<>
-    <h1>חברים 🤝</h1>
+    <div style={{display:"flex",alignItems:"center",gap:12,flexWrap:"wrap"}}><h1 style={{margin:0}}>חברים 🤝</h1><HelpButton topicKey="rooms" /></div>
     <p className="muted">הוסיפו חברים, ואז הזמינו אותם לחדר פרטי עם קוד ההזמנה מ<a href="/rooms">עמוד החדרים</a>.</p>
     {msg && <p className="ok">{msg}</p>}
 
