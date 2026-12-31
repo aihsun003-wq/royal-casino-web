@@ -1,0 +1,24 @@
+/* Mines — page-local 2.5D tile polish */
+.mines25 .stage{border-radius:26px;
+  background:radial-gradient(600px 300px at 50% -70px,rgba(224,35,74,.20),transparent 62%),
+    radial-gradient(520px 280px at 50% 118%,rgba(47,191,113,.16),transparent 62%),
+    linear-gradient(180deg,#1a1409,#0d0a05 72%);
+  box-shadow:inset 0 0 0 2px rgba(212,175,55,.32),inset 0 -30px 54px rgba(0,0,0,.55),0 24px 48px rgba(0,0,0,.6)}
+.mines25 .mines-grid{gap:10px;perspective:800px}
+.mines25 .mines-grid button{border-radius:16px;font-size:28px;
+  background:linear-gradient(160deg,#45351a,#241a0c 58%,#150f06);
+  border:1px solid #6e5518;
+  box-shadow:0 9px 0 #0a0703,0 16px 26px rgba(0,0,0,.55),inset 0 2px 0 rgba(245,215,110,.4);
+  transition:transform .12s ease,box-shadow .12s ease}
+.mines25 .mines-grid button:not(:disabled):hover{transform:translateY(-3px) rotateX(7deg);
+  box-shadow:0 12px 0 #0a0703,0 20px 30px rgba(0,0,0,.6),inset 0 2px 0 rgba(245,215,110,.55)}
+.mines25 .mines-grid button:not(:disabled):active{transform:translateY(4px);
+  box-shadow:0 4px 0 #0a0703,0 10px 18px rgba(0,0,0,.5),inset 0 2px 0 rgba(245,215,110,.3)}
+.mines25 .mines-grid button.revealed{background:radial-gradient(circle at 50% 32%,#2fbf71,#0b3d22 78%);
+  border-color:#4be38a;transform:translateY(5px);
+  box-shadow:0 3px 0 #05240f,0 10px 20px rgba(0,0,0,.5),inset 0 0 22px rgba(75,227,138,.4);
+  text-shadow:0 0 16px rgba(160,255,205,.9)}
+.mines25 .mines-grid button.mine-hit{background:radial-gradient(circle at 50% 32%,#e0234a,#4a0d1c 80%);
+  border-color:#ff5c73;transform:translateY(5px) scale(1.06);
+  box-shadow:0 3px 0 #2c0711,0 0 30px rgba(224,35,74,.75)}
+@media (prefers-reduced-motion:reduce){.mines25 .mines-grid button{transition:none}}

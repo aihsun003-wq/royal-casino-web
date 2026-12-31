@@ -1,0 +1,25 @@
+/* Blackjack — page-local 2.5D polish */
+.bj25 .stage.felt{position:relative;border-radius:26px;
+  background:radial-gradient(680px 360px at 50% -30px,rgba(255,255,255,.16),transparent 60%),
+    radial-gradient(520px 300px at 50% 115%,rgba(0,0,0,.5),transparent 65%),
+    linear-gradient(180deg,#14684a,#0b3d2a 65%,#072a1d);
+  box-shadow:inset 0 0 0 2px rgba(212,175,55,.35),inset 0 0 70px rgba(0,0,0,.55),0 24px 48px rgba(0,0,0,.6)}
+.bj25 .stage.felt::before{content:"";position:absolute;inset:16px;border:2px solid rgba(245,215,110,.28);
+  border-radius:50%/42%;pointer-events:none;box-shadow:inset 0 0 34px rgba(0,0,0,.35)}
+.bj25 .hand{perspective:700px;position:relative;z-index:1}
+.bj25 .playing-card{width:76px;height:106px;border-radius:12px;
+  background:linear-gradient(155deg,#ffffff 0%,#f4eedd 55%,#d9cfb4 100%);
+  box-shadow:0 16px 28px rgba(0,0,0,.55),inset 0 1px 0 #fff,inset 0 -8px 14px rgba(120,95,40,.18);
+  transform:rotateX(9deg)}
+.bj25 .playing-card:nth-child(odd){transform:rotateX(9deg) rotate(-2.4deg) translateY(2px)}
+.bj25 .playing-card:nth-child(even){transform:rotateX(9deg) rotate(2deg)}
+.bj25 .playing-card .suit{font-size:36px;text-shadow:0 2px 3px rgba(0,0,0,.18)}
+.bj25 .playing-card.back{background:
+    radial-gradient(circle at 50% 50%,rgba(245,215,110,.5) 0 16%,transparent 17%),
+    repeating-linear-gradient(45deg,#8c1029 0 9px,#5c0b1a 9px 18px);
+  border:3px solid #f3e5c0;box-shadow:0 16px 28px rgba(0,0,0,.55),inset 0 0 0 3px rgba(0,0,0,.25)}
+.bj25 .hand-label{position:relative;z-index:1;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.bj25 .hand-label .val{background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.35));
+  border-color:rgba(245,215,110,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+.bj25 .action-row button{flex:1;min-height:58px;font-size:18px}
+@media (prefers-reduced-motion:reduce){.bj25 .playing-card{animation:none}}

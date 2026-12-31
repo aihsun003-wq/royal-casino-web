@@ -1,0 +1,16 @@
+/* Plinko — page-local 2.5D board polish */
+.plinko25 .stage{border-radius:26px;
+  background:radial-gradient(600px 300px at 50% -70px,rgba(75,140,255,.24),transparent 62%),
+    linear-gradient(180deg,#101a2e,#090d18 72%);
+  box-shadow:inset 0 0 0 2px rgba(120,170,240,.28),inset 0 -30px 54px rgba(0,0,0,.55),0 24px 48px rgba(0,0,0,.6)}
+.plinko25 .plinko-wrap{padding:14px 10px 12px;border-radius:22px;
+  background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(0,0,0,.34));
+  border:1px solid rgba(140,190,255,.35);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.14),inset 0 -18px 34px rgba(0,0,0,.5),0 18px 38px rgba(0,0,0,.55)}
+.plinko25 .plinko-wrap svg circle{filter:drop-shadow(0 3px 3px rgba(0,0,0,.65))}
+.plinko25 .plinko-slots span{padding:12px 0;border-radius:10px;font-size:13px;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.28),inset 0 -5px 0 rgba(0,0,0,.38),0 8px 16px rgba(0,0,0,.45);
+  transition:transform .18s ease}
+.plinko25 .plinko-slots span.hit{transform:translateY(-5px) scale(1.14);
+  box-shadow:0 0 0 3px var(--gold2),0 0 26px rgba(245,215,110,.75),inset 0 2px 0 rgba(255,255,255,.4)}
+@media (prefers-reduced-motion:reduce){.plinko25 .plinko-slots span{transition:none}}

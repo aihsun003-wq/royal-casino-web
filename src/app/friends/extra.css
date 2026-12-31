@@ -1,0 +1,11 @@
+/* Stage 5 friends — local styles, uses global gold/black vars */
+.friend-row{display:flex;align-items:center;gap:10px;padding:12px 4px;border-bottom:1px solid #2c2513;flex-wrap:wrap}
+.friend-row:last-child{border-bottom:0}
+.friend-row .grow{flex:1;min-width:130px}
+.friend-row .avatar{font-size:30px}
+.friend-row button{min-height:42px;padding:8px 14px;font-size:14px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#5c4a1e;margin-inline-end:5px}
+.dot.on{background:#35d07f;box-shadow:0 0 7px #35d07f}
+.search-row{display:flex;gap:8px}
+.search-row input{flex:1;margin:0}
+.badge{display:inline-block;background:var(--red);color:#fff;border-radius:999px;min-width:22px;text-align:center;padding:1px 7px;font-size:12px;font-weight:800}

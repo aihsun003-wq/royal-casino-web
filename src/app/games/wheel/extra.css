@@ -1,0 +1,16 @@
+/* Wheel — page-local 2.5D polish */
+.wheel25 .stage{border-radius:26px;
+  background:radial-gradient(620px 320px at 50% -70px,rgba(179,18,46,.30),transparent 62%),
+    radial-gradient(520px 280px at 50% 118%,rgba(212,175,55,.20),transparent 62%),
+    linear-gradient(180deg,#200d12,#100708 72%);
+  box-shadow:inset 0 0 0 2px rgba(212,175,55,.36),inset 0 -30px 54px rgba(0,0,0,.55),0 24px 48px rgba(0,0,0,.62)}
+.wheel25 .wheel-wrap::before{content:"";position:absolute;inset:-13px;border-radius:50%;z-index:0;
+  background:repeating-conic-gradient(from 0deg,#f5d76e 0deg 5deg,#5c4a1e 5deg 18deg);
+  box-shadow:0 26px 48px rgba(0,0,0,.68),inset 0 0 0 3px rgba(0,0,0,.35);
+  -webkit-mask:radial-gradient(circle,transparent 0 96.5%,#000 97.5%);
+          mask:radial-gradient(circle,transparent 0 96.5%,#000 97.5%)}
+.wheel25 .wheel-wrap svg{position:relative;z-index:1;
+  filter:drop-shadow(0 20px 36px rgba(0,0,0,.68))}
+.wheel25 .wheel-wrap svg text{text-shadow:0 2px 4px rgba(0,0,0,.7)}
+.wheel25 .wheel-pointer{z-index:4;border-top-width:28px;border-inline-width:16px;
+  filter:drop-shadow(0 6px 8px rgba(0,0,0,.7)) drop-shadow(0 0 10px rgba(245,215,110,.55))}

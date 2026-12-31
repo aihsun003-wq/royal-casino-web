@@ -1,0 +1,69 @@
+/* Stage 3 sports extras: match center + market groups.
+   Imported by sports pages only — globals.css stays untouched. */
+
+.match-center-link {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  margin-top: 10px; padding: 12px; min-height: 48px;
+  border: 1px dashed var(--gold); border-radius: 14px;
+  color: var(--gold2); font-weight: 900; text-align: center;
+  background: rgba(212, 175, 55, .07);
+}
+.match-center-link:active { background: rgba(212, 175, 55, .16); }
+
+.mc-back { display: inline-flex; align-items: center; gap: 6px; font-weight: 900; padding: 10px 2px; min-height: 44px; }
+.mc-score { font-size: clamp(34px, 10vw, 52px); font-weight: 900; color: #fff; }
+.mc-unavailable { text-align: center; color: var(--muted); padding: 14px 8px; margin: 0; }
+.mc-note { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+.mc-market-group { margin: 14px 0; }
+.mc-market-group h3 { margin: 0 2px 8px; font-size: 17px; }
+.mc-market-group .odds-grid { grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); }
+.mc-market-group.exact .odds-grid { grid-template-columns: repeat(auto-fit, minmax(min(96px, 100%), 1fr)); }
+
+.mc-events { list-style: none; margin: 0; padding: 0; }
+.mc-events li {
+  display: flex; align-items: center; gap: 10px;
+  padding: 9px 2px; border-bottom: 1px solid #2c2513;
+}
+.mc-events li:last-child { border-bottom: 0; }
+.mc-events .mc-min {
+  flex: none; min-width: 52px; text-align: center; font-weight: 900; color: var(--gold2);
+  border: 1px solid var(--line); border-radius: 999px; padding: 3px 8px; background: #1c1608;
+}
+.mc-events .mc-ev-main { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.mc-events .mc-ev-score { flex: none; font-weight: 900; color: #fff; }
+.mc-events li.away { flex-direction: row-reverse; text-align: end; }
+
+.mc-stat-row { padding: 8px 0; border-bottom: 1px solid #2c2513; }
+.mc-stat-row:last-child { border-bottom: 0; }
+.mc-stat-vals { display: flex; justify-content: space-between; gap: 10px; font-weight: 800; }
+.mc-stat-vals .mc-stat-title { color: var(--muted); font-weight: 700; text-align: center; flex: 1; }
+.mc-stat-bar { display: flex; gap: 4px; margin-top: 5px; direction: ltr; }
+.mc-stat-bar i { display: block; height: 7px; border-radius: 999px; background: #2c2513; min-width: 4px; }
+.mc-stat-bar i.home { background: linear-gradient(90deg, var(--gold), var(--gold2)); }
+.mc-stat-bar i.away { background: #6b5a33; }
+.mc-stat-group-name { color: var(--gold3); font-weight: 900; margin: 14px 0 2px; }
+.mc-stat-group-name:first-child { margin-top: 0; }
+
+.mc-lineups { display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 720px) { .mc-lineups { grid-template-columns: 1fr 1fr; } }
+.mc-lineup-side h3 { margin: 0 0 4px; font-size: 18px; overflow-wrap: anywhere; }
+.mc-players { list-style: none; margin: 8px 0 0; padding: 0; }
+.mc-players li {
+  display: flex; align-items: center; gap: 10px;
+  padding: 7px 2px; border-bottom: 1px solid #2c2513; overflow-wrap: anywhere;
+}
+.mc-players li:last-child { border-bottom: 0; }
+.mc-shirt {
+  flex: none; width: 34px; height: 34px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--gold); color: var(--gold2); font-weight: 900; background: #1c1608;
+}
+.mc-subs-title { color: var(--muted); font-weight: 900; margin: 12px 0 0; }
+
+.mc-h2h-summary { display: flex; gap: 8px; text-align: center; margin-bottom: 8px; }
+.mc-h2h-summary > div {
+  flex: 1; border: 1px solid var(--line); border-radius: 14px; padding: 10px 4px; background: #1c1608;
+}
+.mc-h2h-summary b { display: block; font-size: 24px; color: #fff; }
+.mc-h2h-summary span { color: var(--muted); font-size: 13px; }

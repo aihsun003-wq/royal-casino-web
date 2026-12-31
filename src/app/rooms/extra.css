@@ -1,0 +1,31 @@
+/* Stage 5 rooms — local styles, uses global gold/black vars */
+.room-code{font-size:30px;font-weight:900;letter-spacing:4px;color:var(--gold2);direction:ltr;unicode-bidi:isolate;text-align:center}
+.room-row{display:flex;align-items:center;gap:10px;padding:12px 4px;border-bottom:1px solid #2c2513;flex-wrap:wrap}
+.room-row:last-child{border-bottom:0}
+.room-row .grow{flex:1;min-width:140px}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;color:var(--muted)}
+.pill.on{color:#9fe8a9;border-color:var(--green)}
+.pill.off{color:#ff9a9a;border-color:var(--red)}
+.pill.gold{color:var(--gold2);border-color:var(--gold)}
+.member-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:10px;margin:12px 0}
+.member{border:1px solid var(--line);border-radius:14px;padding:12px;background:#120e07;text-align:center}
+.member.turn{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 0 18px rgba(212,175,55,.35)}
+.member .avatar{font-size:34px;line-height:1.2}
+.member .dice{font-size:38px;letter-spacing:4px;min-height:48px;color:var(--gold3)}
+.member .score{font-weight:900;color:var(--gold2)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#5c4a1e;margin-inline-end:5px}
+.dot.on{background:#35d07f;box-shadow:0 0 7px #35d07f}
+.chat-box{max-height:320px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:6px 2px}
+.chat-msg{max-width:85%;padding:8px 12px;border-radius:14px;background:#211a0f;border:1px solid #2c2513;align-self:flex-start;word-break:break-word}
+.chat-msg.mine{align-self:flex-end;background:#2e2410;border-color:var(--line)}
+.chat-msg.system{align-self:center;background:transparent;border:0;color:var(--muted);font-size:13px;text-align:center}
+.chat-msg b{color:var(--gold2);font-size:13px;display:block}
+.chat-msg time{color:var(--muted);font-size:11px;margin-inline-start:6px}
+.chat-form{display:flex;gap:8px;margin-top:10px}
+.chat-form input{flex:1;margin:0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.actions button{flex:1;min-width:130px}
+.join-row{display:flex;gap:8px}
+.join-row input{flex:1;margin:0;text-align:center;letter-spacing:3px;font-weight:800;text-transform:uppercase}
+.big-dice{font-size:64px;text-align:center;letter-spacing:10px;color:var(--gold3);min-height:80px}
+@media(max-width:560px){.room-code{font-size:24px}.member .dice{font-size:30px}}

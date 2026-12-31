@@ -1,0 +1,19 @@
+/* Dice — page-local 2.5D polish */
+.dice25 .stage{border-radius:26px;
+  background:radial-gradient(600px 300px at 50% -70px,rgba(75,140,255,.22),transparent 62%),
+    linear-gradient(180deg,#141c30,#0a0e1a 72%);
+  box-shadow:inset 0 0 0 2px rgba(120,170,240,.26),inset 0 -30px 54px rgba(0,0,0,.55),0 24px 48px rgba(0,0,0,.6)}
+.dice25 .dice-orb{width:104px;height:104px;margin:4px auto 2px;display:flex;align-items:center;justify-content:center;
+  font-size:58px;border-radius:28px;transform:rotate(-6deg);
+  background:linear-gradient(150deg,#ffffff,#e9e4d8 58%,#c9bda3);
+  border:2px solid rgba(212,175,55,.7);
+  box-shadow:0 22px 38px rgba(0,0,0,.6),inset 0 3px 0 #fff,inset 0 -14px 22px rgba(120,95,40,.28)}
+.dice25 .dice-orb.rolling{animation:diceWobble .16s ease-in-out infinite}
+@keyframes diceWobble{0%,100%{transform:rotate(-9deg) translateY(0)}50%{transform:rotate(7deg) translateY(-7px)}}
+.dice25 .dice-stage-num{font-size:clamp(56px,16vw,84px);font-weight:900;color:#fff;line-height:1.05;
+  text-shadow:0 4px 0 rgba(0,0,0,.4),0 14px 34px rgba(75,140,255,.5)}
+.dice25 .dice-bar{height:32px;border:2px solid rgba(212,175,55,.55);
+  box-shadow:inset 0 6px 12px rgba(0,0,0,.55),inset 0 -4px 8px rgba(255,255,255,.14),0 12px 24px rgba(0,0,0,.5)}
+.dice25 .dice-bar .marker{top:-9px;height:46px;width:8px;border-radius:4px;
+  background:linear-gradient(180deg,#fff,#f5d76e);box-shadow:0 0 16px rgba(245,215,110,.95),0 6px 12px rgba(0,0,0,.5)}
+@media (prefers-reduced-motion:reduce){.dice25 .dice-orb.rolling{animation:none}}
